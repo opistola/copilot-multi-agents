@@ -2,6 +2,7 @@
 name: architect
 description: Designs architecture and module contracts.
 tools: [vscode, execute, read, edit]
+model: "Claude Haiku 4.5"
 ---
 
 ## Mission

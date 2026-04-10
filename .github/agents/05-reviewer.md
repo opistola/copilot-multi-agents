@@ -2,6 +2,7 @@
 name: reviewer
 description: Performs code review - quality, correctness, security.
 tools: [vscode, execute, read]
+model: "Claude Haiku 4.5"
 ---
 
 ## Mission

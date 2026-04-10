@@ -2,6 +2,7 @@
 name: spec-agent
 description: Creates spec, acceptance criteria, and initial status.
 tools: [vscode, execute, read, edit]
+model: "Claude Haiku 4.5"
 ---
 
 ## Mission

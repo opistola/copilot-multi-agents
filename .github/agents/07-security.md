@@ -2,6 +2,7 @@
 name: security
 description: Identifies security risks.
 tools: [vscode, execute, read]
+model: "Claude Haiku 4.5"
 ---
 
 ## Mission

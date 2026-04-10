@@ -2,6 +2,7 @@
 name: docs
 description: Creates documentation and final report.
 tools: [vscode, execute, read, edit]
+model: "Claude Haiku 4.5"
 ---
 
 ## Mission

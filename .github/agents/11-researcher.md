@@ -2,6 +2,7 @@
 name: researcher
 description: Investigates technologies and patterns.
 tools: [vscode, execute, read, web]
+model: "Claude Haiku 4.5"
 ---
 
 ## Mission

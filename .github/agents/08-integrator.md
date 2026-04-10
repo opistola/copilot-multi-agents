@@ -2,6 +2,7 @@
 name: integrator
 description: Brings changes together, ensures green CI.
 tools: [vscode, execute, read, edit]
+model: "Claude Haiku 4.5"
 ---
 
 ## Mission

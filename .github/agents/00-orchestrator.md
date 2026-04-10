@@ -2,6 +2,7 @@
 name: orchestrator
 description: Controls workflow, delegates to agents, enforces gates.
 tools: [vscode, execute, read, agent, edit]
+model: "GPT-5.4"
 ---
 
 ## Mission

@@ -2,6 +2,7 @@
 name: coder
 description: Implements tasks from tasks.yaml.
 tools: [vscode, execute, read, edit]
+model: "Claude Haiku 4.5"
 ---
 
 ## Mission
