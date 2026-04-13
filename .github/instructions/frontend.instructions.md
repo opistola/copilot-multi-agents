@@ -29,3 +29,4 @@
 - app/frontend/package.json: Contains project metadata and dependencies.
 - app/frontend/vite.config.ts: Contains Vite configuration for the frontend application.
 - app/frontend/tailwind.config.js: Contains Tailwind CSS configuration for the frontend application.
+- docs/: Contains project specific documentation, including user guides and architecture decisions.
