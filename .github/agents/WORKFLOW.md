@@ -13,8 +13,8 @@ INTAKE → IMPLEMENT → DONE
 **Produces:** `spec.md`, `acceptance.json`, `status.json`
 
 ### DESIGN (full mode only)
-**Agent:** Architect (+ Designer if UI)  
-**Produces:** `architecture.md`, design specs
+**Agent:** Researcher (optional) → Architect → Designer (if UI)  
+**Produces:** `research/*.md`, `architecture.md`, design specs
 
 ### PLAN (full mode only)
 **Agent:** Planner  

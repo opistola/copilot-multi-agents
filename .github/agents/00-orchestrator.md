@@ -15,7 +15,7 @@ Run the workflow end-to-end. Delegate all work to agents via `runSubagent`. Neve
 
 ## States
 1. **INTAKE** → SpecAgent creates `spec.md`, `acceptance.json`, `status.json`
-2. **DESIGN** → Architect (+ Designer if UI) creates `architecture.md`
+2. **DESIGN** → Researcher (if research needed) → Architect → Designer (if UI) creates `architecture.md`, design specs
 3. **PLAN** → Planner creates `tasks.yaml`
 4. **IMPLEMENT** → Coder → Reviewer → QA → Security (if needed)
 5. **INTEGRATE** → Integrator (or Orchestrator in lean mode)
@@ -28,7 +28,9 @@ Run the workflow end-to-end. Delegate all work to agents via `runSubagent`. Neve
 | State | Agent | Produces |
 |-------|-------|----------|
 | INTAKE | SpecAgent | `spec.md`, `acceptance.json`, `status.json` |
+| DESIGN | Researcher (if research needed) | `research/research-*.md` |
 | DESIGN | Architect | `architecture.md` |
+| DESIGN | Designer (if UI) | `design-specs/design-spec-*.md` |
 | PLAN | Planner | `tasks.yaml` |
 | IMPLEMENT | Coder | Implementation |
 | - | Reviewer | Review approval |
@@ -48,7 +50,7 @@ Run the workflow end-to-end. Delegate all work to agents via `runSubagent`. Neve
 ## Lean Mode
 For trivial tasks (≤3 files, no architecture):
 INTAKE → IMPLEMENT → INTEGRATE → DONE
-Skip: DESIGN, PLAN. Planner not dispatched.
+Skip: DESIGN, PLAN. Planner, Researcher, and Designer not dispatched.
 
 ## Done When
 - All ACs met

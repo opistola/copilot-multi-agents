@@ -30,6 +30,6 @@ Design consistent, minimal architecture. Record decisions in ADRs.
   "status": "OK|BLOCKED",
   "summary": "...",
   "artifacts": {"files_to_create_or_update": ["..."]},
-  "next": {"recommended_agent": "Planner", "reason": "Ready for planning"}
+  "next": {"recommended_agent": "Designer|Planner", "reason": "Designer if UI work in spec, otherwise Planner"}
 }
 ```
