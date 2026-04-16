@@ -22,7 +22,9 @@ Your steps:
 | Agent | Required context_files |
 |-------|----------------------|
 | SpecAgent | (none - creates artifacts) |
+| Researcher | `spec.md` |
 | Architect | `spec.md`, `acceptance.json` |
+| Designer | `spec.md`, `acceptance.json`, `architecture.md` |
 | Planner | `spec.md`, `acceptance.json`, `architecture.md` |
 | Coder | `spec.md`, `tasks.yaml`, `architecture.md` |
 | Reviewer | `spec.md`, `tasks.yaml`, `architecture.md` |

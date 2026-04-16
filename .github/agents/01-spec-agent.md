@@ -42,6 +42,6 @@ Turn vague goals into clear specs with acceptance criteria.
   "status": "OK|BLOCKED",
   "summary": "...",
   "artifacts": {"files_to_create_or_update": ["..."]},
-  "next": {"recommended_agent": "Architect|Coder", "reason": "..."}
+  "next": {"recommended_agent": "Researcher|Architect|Coder", "reason": "..."}
 }
 ```
