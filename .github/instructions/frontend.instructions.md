@@ -20,7 +20,7 @@
 - Fully responsive design for both desktop and mobile devices.
 - Fully tested with unit and integration tests covering at least 80% of the codebase.
 - Follow best practices for accessibility (e.g., proper use of ARIA attributes, keyboard navigation, color contrast).
-- Ensure good performance with fast load times and smooth interactions.
+- Should use green and orange colors for the UI, with a clean and modern design aesthetic.
 
 ## Folder Structure
 
